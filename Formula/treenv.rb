@@ -5,21 +5,21 @@
 class Treenv < Formula
   desc "Per-worktree ports, env files, Docker Compose and dependencies for git worktrees"
   homepage "https://github.com/sahil-ranpariya/treenv"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sahil-ranpariya/treenv/releases/download/v0.1.2/treenv_0.1.2_darwin_amd64.tar.gz"
-      sha256 "738bd3b504d42624d800d1e8d405c328d7e824c759e28d5f4713699cf1371911"
+      url "https://github.com/sahil-ranpariya/treenv/releases/download/v0.1.3/treenv_0.1.3_darwin_amd64.tar.gz"
+      sha256 "2f74686df8b7f3592c134bbc516e0c2e60e43d260007c647d756e2559b860806"
 
       define_method(:install) do
         bin.install "treenv"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sahil-ranpariya/treenv/releases/download/v0.1.2/treenv_0.1.2_darwin_arm64.tar.gz"
-      sha256 "aa79a2332e60daf8335643b9fc9868518ea966d352aaf7cb827dace1ecc504b4"
+      url "https://github.com/sahil-ranpariya/treenv/releases/download/v0.1.3/treenv_0.1.3_darwin_arm64.tar.gz"
+      sha256 "292876a0a319b5cea12741ea5f21b42029274d900cec98a798c7f10ff1230dd3"
 
       define_method(:install) do
         bin.install "treenv"
@@ -29,15 +29,15 @@ class Treenv < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sahil-ranpariya/treenv/releases/download/v0.1.2/treenv_0.1.2_linux_amd64.tar.gz"
-      sha256 "598a84fc69a64e7a33434da764bcc4e584d4129b44a25341e6b1013ece018e7c"
+      url "https://github.com/sahil-ranpariya/treenv/releases/download/v0.1.3/treenv_0.1.3_linux_amd64.tar.gz"
+      sha256 "736301e333ffd00cf4cc266807b25aecfffbd704a49e0dc9b6560d3813aba0bf"
       define_method(:install) do
         bin.install "treenv"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sahil-ranpariya/treenv/releases/download/v0.1.2/treenv_0.1.2_linux_arm64.tar.gz"
-      sha256 "35c6081e8ef689be9d0559e3459f8f8b74cdf4c7d6c6d70725ac5e913f90fa30"
+      url "https://github.com/sahil-ranpariya/treenv/releases/download/v0.1.3/treenv_0.1.3_linux_arm64.tar.gz"
+      sha256 "14bd92eea88acc3e66c115f68ec01fda2beca4a84976db7fbaa6c1564ae7bc28"
       define_method(:install) do
         bin.install "treenv"
       end
